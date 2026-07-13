@@ -1,0 +1,262 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #c5d3e0;
+    color: #333;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar-brand {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    transition: .3s;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero {
+    height: 90vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+        url("./images/watch.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.hero .btn {
+    padding: 12px 35px;
+    font-size: 18px;
+}
+
+/* ==========================
+   Section Title
+========================== */
+
+section h2 {
+    font-weight: 700;
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.card {
+    border: none;
+    transition: .4s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .2);
+}
+
+.card img {
+    height: 300px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+.card-body h5 {
+    font-weight: 600;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn-dark {
+    transition: .3s;
+}
+
+.btn-dark:hover {
+    background: #ffc107;
+    color: #000;
+    border-color: #ffc107;
+}
+
+/* ==========================
+   Gallery
+========================== */
+
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .25);
+}
+
+/* ==========================
+   Categories Icons
+========================== */
+
+.card i {
+    color: #ffc107;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.accordion-button {
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #212529;
+    color: #fff;
+}
+
+/* ==========================
+   Date & Time
+========================== */
+
+#datetime {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer a {
+    text-decoration: none;
+    transition: .3s;
+}
+
+footer a:hover {
+    color: #ffc107 !important;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+/* ==========================
+   Contact Form
+========================== */
+
+form input,
+form textarea {
+    border-radius: 10px !important;
+}
+
+textarea {
+    resize: none;
+}
+
+/* ==========================
+   About Page
+========================== */
+
+.about-img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px) {
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero {
+        height: 70vh;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .hero {
+        height: 60vh;
+    }
+
+    .card img {
+        height: 250px;
+    }
+
+    .gallery-img {
+        height: 200px;
+    }
+
+}
+
+@media(max-width:576px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero .btn {
+        font-size: 16px;
+    }
+
+}
